@@ -4,7 +4,7 @@
 
 - `musicmap/` is a Python acquisition + embedding pipeline: Spotify catalog -> YouTube Music resolution -> yt-dlp audio -> Essentia/TensorFlow embeddings -> per-album and flat artifacts.
 - `docs/objective/` is the product spec for the full album map. Clustering, PCA, UMAP, and the frontend are **not implemented yet**; do not assume code exists for those stages.
-- No real `README` (`README.md` is an 18-byte GitHub stub), no `pyproject.toml`, no `setup.py`. Run the package from the repo root without installing.
+- No `pyproject.toml` or `setup.py`. Run the package from the repo root without installing. `README.md` is the project entry point; keep its commands in sync with `musicmap/cli.py`.
 - Git repository, default branch `main`. Conventional Commits only, no AI attribution trailers.
 - Secrets live in a gitignored root `.env` (template: `.env.example`). Never commit `.env`, `.cache`, `tests/.cache`, or `tests/oauth.json`.
 
