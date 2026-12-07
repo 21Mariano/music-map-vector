@@ -1,0 +1,16 @@
+essentia-tensorflow==2.1b6.dev1389
+numpy
+openpyxl
+pyarrow
+pyjanitor
+ipykernel
+pandas
+matplotlib
+scikit-learn
+seaborn
+graphviz
+python-dotenv
+spotipy
+tensorflow==2.12
+ytmusicapi==1.12.4
+yt-dlp==2026.11.23

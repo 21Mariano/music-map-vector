@@ -1,0 +1,29 @@
+# ── Secrets — never commit ───────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.cache
+tests/.cache
+tests/oauth.json
+
+# ── Runtime state and artifacts ──────────────────────────────────────────
+data/
+tests/data/
+audio_downloads/
+tests/audio_downloads/
+
+# ── Large local fixtures (manual experiments, never tests) ───────────────
+tests/music/
+
+# ── Model checkpoints — fetch with: python scripts/fetch_models.py ───────
+tests/models/*.pb
+
+# ── Python ───────────────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
