@@ -4,6 +4,7 @@
 !.env.example
 .cache
 tests/.cache
+tests/cookies.txt
 tests/oauth.json
 
 # ── Runtime state and artifacts ──────────────────────────────────────────
