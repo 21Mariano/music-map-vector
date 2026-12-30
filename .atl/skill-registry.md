@@ -4,9 +4,9 @@
 
 ## Sources scanned
 
-- C:\Users\maria\.config\opencode\skills
-- C:\Users\maria\.claude\skills
-- C:\Users\maria\.copilot\skills
+- /home/mariano/.config/opencode/skills
+- /home/mariano/.claude/skills
+- /home/mariano/.copilot/skills
 
 ## Contract
 
@@ -18,13 +18,13 @@
 
 | Skill | Trigger / description | Scope | Path |
 | --- | --- | --- | --- |
-| `chained-pr` | Trigger: PRs over 400 lines, stacked PRs, review slices. Split oversized changes into chained PRs that protect review focus. | user | `C:\Users\maria\.config\opencode\skills\chained-pr\SKILL.md` |
-| `cognitive-doc-design` | Design docs that reduce cognitive load. Trigger: writing guides, READMEs, RFCs, onboarding, architecture, or review-facing docs. | user | `C:\Users\maria\.config\opencode\skills\cognitive-doc-design\SKILL.md` |
-| `go-testing` | Trigger: Go tests, go test coverage, Bubbletea teatest, golden files. Apply focused Go testing patterns. | user | `C:\Users\maria\.config\opencode\skills\go-testing\SKILL.md` |
-| `judgment-day` | Trigger: judgment day, dual review, adversarial review, juzgar. Run explicit blind dual review with at most two scoped fix/re-judgment rounds. | user | `C:\Users\maria\.config\opencode\skills\judgment-day\SKILL.md` |
-| `skill-creator` | Trigger: new skills, agent instructions, documenting AI usage patterns. Create LLM-first skills with valid frontmatter. | user | `C:\Users\maria\.config\opencode\skills\skill-creator\SKILL.md` |
-| `skill-improver` | Trigger: improve skills, audit skills, refactor skills, skill quality. Audit and upgrade existing LLM-first skills. | user | `C:\Users\maria\.config\opencode\skills\skill-improver\SKILL.md` |
-| `work-unit-commits` | Plan commits as reviewable work units. Trigger: commit splitting, chained PRs, or keeping tests and docs with code. | user | `C:\Users\maria\.config\opencode\skills\work-unit-commits\SKILL.md` |
+| `chained-pr` | Trigger: PRs over 400 lines, stacked PRs, review slices. Split oversized changes into chained PRs that protect review focus. | user | `/home/mariano/.config/opencode/skills/chained-pr/SKILL.md` |
+| `cognitive-doc-design` | Design docs that reduce cognitive load. Trigger: writing guides, READMEs, RFCs, onboarding, architecture, or review-facing docs. | user | `/home/mariano/.config/opencode/skills/cognitive-doc-design/SKILL.md` |
+| `go-testing` | Trigger: Go tests, go test coverage, Bubbletea teatest, golden files. Apply focused Go testing patterns. | user | `/home/mariano/.config/opencode/skills/go-testing/SKILL.md` |
+| `judgment-day` | Trigger: judgment day, dual review, adversarial review, juzgar. Run explicit blind dual review with at most two scoped fix/re-judgment rounds. | user | `/home/mariano/.config/opencode/skills/judgment-day/SKILL.md` |
+| `skill-creator` | Trigger: new skills, agent instructions, documenting AI usage patterns. Create LLM-first skills with valid frontmatter. | user | `/home/mariano/.config/opencode/skills/skill-creator/SKILL.md` |
+| `skill-improver` | Trigger: improve skills, audit skills, refactor skills, skill quality. Audit and upgrade existing LLM-first skills. | user | `/home/mariano/.config/opencode/skills/skill-improver/SKILL.md` |
+| `work-unit-commits` | Plan commits as reviewable work units. Trigger: commit splitting, chained PRs, or keeping tests and docs with code. | user | `/home/mariano/.config/opencode/skills/work-unit-commits/SKILL.md` |
 
 ## Loading protocol
 

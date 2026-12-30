@@ -57,7 +57,7 @@ cp .env.example .env                      # then fill in the Spotify credentials
 - Album matching never falls back to the first search result: results are `exact`, `edition`, or `unmatched`. Edition matching is track-level title+duration and becomes `unmatched` below 50% coverage.
 - Resume source of truth is the artifact tree, not `state.db`. An album is done only when `album.json` says `status: done`; per-track `.npz` files are reused only when their `patch_hop` stamp matches. Audio is deleted after `done` unless `--keep-audio`.
 - Downloads are named by video id, never by track title (titles hit `File name too long`).
-- Keep the `requirements.txt` pins (Essentia 2.1b6.dev1389, TensorFlow 2.12, ytmusicapi 1.12.4, yt-dlp). The quirks above are tied to those versions; do not bump casually.
+- Keep the `requirements.txt` pins (Essentia 2.1b6.dev1389, ytmusicapi 1.12.4, yt-dlp). The quirks above are tied to those versions; do not bump casually. `essentia-tensorflow` bundles its own TensorFlow runtime; the Python `tensorflow` package is unused and its 2.12 pin has no wheels for Python 3.12, so it is intentionally not listed.
 
 ## Credentials and secrets
 

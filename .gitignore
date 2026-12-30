@@ -12,6 +12,7 @@ data/
 tests/data/
 audio_downloads/
 tests/audio_downloads/
+tests/audio_downloads_test/
 
 # ── Large local fixtures (manual experiments, never tests) ───────────────
 tests/music/
